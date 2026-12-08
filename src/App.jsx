@@ -30,7 +30,7 @@ export default function App() {
         <Marquee />
         <Services />
         <Work />
-        <Team />
+        {/* <Team /> */}
         <FAQ />
         <Contact />
       </main>
